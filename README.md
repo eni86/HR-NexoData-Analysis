@@ -9,8 +9,8 @@
 Capstone data analytics project (**ClikaTech**) focused on evaluating equal opportunity, employee turnover, and time spent without an assigned project (*bench*) at a fictional regional firm (**NexoData Solutions**).
 
 ### Project Files
-- **Power BI Dashboard:** `NexoData_HR_Analytics.pbix` *(replace with your exact filename)*
-- **Technical Report (PDF):** `Descripcion_del_preceso_analisis.pdf` *(replace with your exact filename)*
+- **Power BI Dashboard:** `Employees.pbix` 
+- **Technical Report (PDF):** `Descripcion_del_preceso_analisis.pdf`
 
 ### Data Source & Context
 The dataset is inspired by a generic employee dataset from [Kaggle](https://www.kaggle.com/datasets/tawfikelmetwally/employee-dataset), modified to simulate realistic regional HR records for Latin America with intentional source inconsistencies for cleaning practice. After deduplication, the final dataset contains **4,653 unique employee records** (down from 4,668 raw rows).
@@ -47,9 +47,8 @@ The dataset is inspired by a generic employee dataset from [Kaggle](https://www.
 Proyecto final de analítica de datos (**ClikaTech**) orientado a evaluar la igualdad de oportunidades, la rotación de personal y la permanencia sin proyecto asignado (*banca*) en una firma regional ficticia (**NexoData Solutions**).
 
 ### Archivos del proyecto
-- **Tablero Power BI:** `NexoData_HR_Analytics.pbix` *(reemplazar por tu nombre exacto)*
-- **Informe técnico (PDF):** `Descripcion_del_preceso_analisis.pdf` *(reemplazar por tu nombre exacto)*
-
+- **Tablero Power BI:** `Employees.pbix`
+- **Informe técnico (PDF):** `Description_of_the_Analysis_Process.pdf`
 ### Origen de los datos y contexto
 Los datos están inspirados en un dataset público de empleados de [Kaggle](https://www.kaggle.com/datasets/tawfikelmetwally/employee-dataset), modificado para simular registros de RR. HH. en Latinoamérica con inconsistencias de origen introducidas para practicar limpieza. Tras eliminar duplicados, la base final cuenta con **4.653 empleados únicos** (a partir de 4.668 registros iniciales).
 
