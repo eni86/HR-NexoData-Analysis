@@ -30,9 +30,9 @@ The dataset is inspired by a generic employee dataset from [Kaggle](https://www.
 - **Young age structure:** age-replacement index of **2.32** (predominance of employees under 31). Overall, **10.27%** of the workforce has been on the bench at least once, peaking in the **31–35** bracket (**11.1%**).
 
 ### Dashboard Preview
-![Demographic Study](Employees1.jpg)
-![Gender Analysis](Employees2.jpg)
-![Age analysis](Employees3.jpg)
+![Demographic Study](Employees1.png)
+![Gender Analysis](Employees2.png)
+![Age analysis](Employees3.png)
 
 ### Tech Stack
 - Power BI
@@ -67,9 +67,9 @@ Los datos están inspirados en un dataset público de empleados de [Kaggle](http
 - **Estructura etaria joven:** índice de relevo etario de **2,32** (predominio de menores de 31 años). El **10,27%** del plantel estuvo alguna vez en banca, con un pico en el tramo **31–35 años** (**11,1%**).
 
 ### Vista previa del tablero
-![Estudio demográfico](Employees1.jpg)
-![Estudio por Género](Employees2.jpg)
-![Estudio por franja etaria](Employees3.jpg)
+![Estudio demográfico](Employees1.png)
+![Estudio por Género](Employees2.png)
+![Estudio por franja etaria](Employees3.png)
 
 ### Stack
 - Power BI
