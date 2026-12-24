@@ -10,7 +10,7 @@ Capstone data analytics project (**ClikaTech**) focused on evaluating equal oppo
 
 ### Project Files
 - **Power BI Dashboard:** `Employees.pbix` 
-- **Technical Report (PDF):** `Descripcion_del_preceso_analisis.pdf`
+- **Technical Report (PDF):** `Description_of_the_Analysis_Process.pdf`
 
 ### Data Source & Context
 The dataset is inspired by a generic employee dataset from [Kaggle](https://www.kaggle.com/datasets/tawfikelmetwally/employee-dataset), modified to simulate realistic regional HR records for Latin America with intentional source inconsistencies for cleaning practice. After deduplication, the final dataset contains **4,653 unique employee records** (down from 4,668 raw rows).
